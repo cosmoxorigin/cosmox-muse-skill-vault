@@ -1,4 +1,4 @@
-# Contributing to Awesome Muse Skills
+# Contributing to Cosmox Muse Skill Vault
 
 Thanks for helping grow the catalog! Please follow these steps so every skill stays safe, consistent, and useful.
 

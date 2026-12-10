@@ -16,7 +16,7 @@ REPO_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SKILLS_DIR = os.path.join(REPO_ROOT, "skills")
 OUT_ROOT = os.path.join(REPO_ROOT, "skills.json")
 OUT_WEB = os.path.join(REPO_ROOT, "website", "data", "skills.json")
-GITHUB_PLACEHOLDER = "https://github.com/aicodedecode/awesome-muse-skills"
+GITHUB_PLACEHOLDER = "https://github.com/cosmoxorigin/cosmox-muse-skill-vault"
 
 
 def parse_frontmatter(path):
@@ -49,7 +49,7 @@ def main():
             "category": fm.get("category", "general"),
             "path": f"skills/{dirname}",
             "github_url": f"{GITHUB_PLACEHOLDER}/tree/main/skills/{dirname}",
-            "author": "awesome-muse-skills",
+            "author": "cosmox-muse-skill-vault",
             "license": "MIT",
         })
     payload = json.dumps(entries, indent=2, ensure_ascii=False) + "\n"

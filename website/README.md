@@ -1,4 +1,4 @@
-# Website — Awesome Muse Skills catalog
+# Website — Cosmox Muse Skill Vault catalog
 
 Static catalog site (Next.js App Router + TypeScript), deployable to Vercel as a fully static export.
 
@@ -31,7 +31,7 @@ Open http://localhost:3000.
 
 ## Replacing the placeholder GitHub URL
 
-Search the repo for `aicodedecode` and replace with your GitHub username/org:
+Search the repo for `cosmoxorigin` and replace with your GitHub username/org:
 
 - `README.md` (Quickstart clone URL)
 - `website/app/layout.tsx` (header GitHub link)

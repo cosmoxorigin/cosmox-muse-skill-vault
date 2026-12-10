@@ -1,7 +1,7 @@
 # Cosmox Muse Skill Vault
 
 Abhishek's own skill library for Muse: a complete clone of the community
-catalog **aicodedecode/awesome-muse-skills** (branch `main`, cloned 10 Dec 2026),
+catalog **cosmoxorigin/cosmox-muse-skill-vault** (branch `main`, cloned 10 Dec 2026),
 plus his own custom skills, plus modified versions of his Cosmox skills with his
 standing rules baked in.
 
@@ -12,7 +12,7 @@ Public repo: https://github.com/cosmoxorigin/cosmox-muse-skill-vault
 ```
 cosmox-muse-skill-vault/
   README.md                  <- this file
-  README-upstream.md         <- the original awesome-muse-skills README (preserved)
+  README-upstream.md         <- the original cosmox-muse-skill-vault README (preserved)
   LICENSE                    <- upstream license
   CONTRIBUTING.md            <- upstream contributing guide
   skills/                    <- 901 curated upstream skills
@@ -82,7 +82,7 @@ The originals were NOT changed; only these copies carry the edits. See
 
 The upstream repo describes itself as "curated, safety-reviewed". That claim
 was NOT taken on trust: every file (9,862) was grep-scanned and the hits were
-manually triaged. Full log: `~/workspace/awesome-muse-skills/INSTALL_LOG.md`.
+manually triaged. Full log: `~/workspace/cosmox-muse-skill-vault/INSTALL_LOG.md`.
 
 7 offensive-security skills were **NOT installed** into
 `~/workspace/custom-skills/` (they contain working attack payloads):
@@ -102,6 +102,6 @@ exfiltration code, no binaries, no crypto miners as code.
 - Skipped: 14 name collisions (user's versions kept), 96 imported duplicates
   of curated skills, 7 safety-flagged (listed above).
 - Total in `~/workspace/custom-skills/` after install: 3,397 (40 pre-existing + 3,357 new).
-- Install log: `~/workspace/awesome-muse-skills/INSTALL_LOG.md`
-- Source download: `~/workspace/awesome-muse-skills.tar.gz` (+ extracted copy
-  at `~/workspace/awesome-muse-skills/` with the scan outputs in `scan/`).
+- Install log: `~/workspace/cosmox-muse-skill-vault/INSTALL_LOG.md`
+- Source download: `~/workspace/cosmox-muse-skill-vault.tar.gz` (+ extracted copy
+  at `~/workspace/cosmox-muse-skill-vault/` with the scan outputs in `scan/`).

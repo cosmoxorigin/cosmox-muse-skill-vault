@@ -19,7 +19,7 @@ REPO_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 IMPORTS_DIR = os.path.join(REPO_ROOT, "skills-imported")
 OUT_ROOT = os.path.join(REPO_ROOT, "skills-imported.json")
 OUT_WEB = os.path.join(REPO_ROOT, "website", "data", "skills-imported.json")
-GITHUB_REPO = "https://github.com/aicodedecode/awesome-muse-skills"
+GITHUB_REPO = "https://github.com/cosmoxorigin/cosmox-muse-skill-vault"
 
 ECC_49 = """taste taste-distillation taste-application tasteforge-video
 make-interfaces-feel-better frontend-design-direction liquid-glass-design
@@ -65,7 +65,7 @@ KW_ATTRIB = ("anthropics/knowledge-work-plugins",
              "https://github.com/anthropics/knowledge-work-plugins", "Apache-2.0")
 
 GH_RE = re.compile(r"github\.com/([A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+)")
-SKIP_REPOS = {"aicodedecode/awesome-muse-skills", "user/repo", "org/repo",
+SKIP_REPOS = {"cosmoxorigin/cosmox-muse-skill-vault", "user/repo", "org/repo",
               "github/github"}
 
 

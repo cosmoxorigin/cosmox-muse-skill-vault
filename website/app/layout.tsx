@@ -13,20 +13,20 @@ const fraunces = Fraunces({
 export const metadata: Metadata = {
   metadataBase: new URL('https://aimuse-rho.vercel.app/'),
   title: {
-    default: 'Awesome Muse Skills — 3,461 agent skills for Meta’s Muse',
-    template: '%s · Awesome Muse Skills',
+    default: 'Cosmox Muse Skill Vault — 3,461 agent skills for Meta’s Muse',
+    template: '%s · Cosmox Muse Skill Vault',
   },
   description:
     'A community catalog of 3,461 agent skills for Meta’s Muse personal assistant — 901 originals written from scratch plus 2,560 curated open-source imports. Browse, search, and use them in seconds. Free and open source (MIT).',
   openGraph: {
-    title: 'Awesome Muse Skills',
+    title: 'Cosmox Muse Skill Vault',
     description:
       '3,461 agent skills for Meta’s Muse — browse, search, read the full skill on the site, copy it, and paste it into chat.',
     type: 'website',
   },
 };
 
-const REPO = 'https://github.com/aicodedecode/awesome-muse-skills';
+const REPO = 'https://github.com/cosmoxorigin/cosmox-muse-skill-vault';
 
 export default function RootLayout({
   children,
@@ -48,7 +48,7 @@ export default function RootLayout({
               <span className="brand-mark" aria-hidden="true">
                 ✦
               </span>
-              Awesome Muse Skills
+              Cosmox Muse Skill Vault
             </a>
             <nav className="nav-links" aria-label="Primary">
               <a href={`${BP}/skills`}>Catalog</a>
@@ -74,7 +74,7 @@ export default function RootLayout({
                   <span className="brand-mark" aria-hidden="true">
                     ✦
                   </span>
-                  Awesome Muse Skills
+                  Cosmox Muse Skill Vault
                 </a>
                 <p>
                   A community catalog of agent skills for Meta&rsquo;s Muse
