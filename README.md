@@ -5,7 +5,7 @@ catalog **aicodedecode/awesome-muse-skills** (branch `main`, cloned 10 Dec 2026)
 plus his own custom skills, plus modified versions of his Cosmox skills with his
 standing rules baked in.
 
-Local build only. Nothing here has been pushed to GitHub or published anywhere.
+Public repo: https://github.com/cosmoxorigin/cosmox-muse-skill-vault
 
 ## Folder structure
 
