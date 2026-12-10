@@ -1,0 +1,21 @@
+name: recovered_skill_notes
+title: Recovered skill notes
+description: Local skill notes preserved from the previous layout and awaiting review.
+category: Learning and customization
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: retired
+  needs_review: false
+  evidence_handles:
+  - custom-skill recovered_skill_notes inventory revision 67adf91e7d153c68909ad2f7d166c1f6b24a86efdcfe476d9147f95c72298cf2
+  - /home/hatch/workspace/custom-skills/recovered-skill-notes/SKILL.md
+  - /home/hatch/workspace/custom-skills/recovered-skill-notes/references/ (22 files, e.g. recovered-0700968b1dbbb1b7.md run sirun_5b9b34d455e348b99b458699d1c89b5d)
+  measurement:
+    proxy_metric_id: active_managed_skill_count
+    success_criterion: Managed active count holds at 0 and recovered_skill_notes is absent from skill discovery and prompt listing across the 3-day window, with no task failing because it referenced the retired skill.
+    window_days: 3
+  rationale: 'The managed skill recovered_skill_notes (the loop''s only learned file) is an empty recovery shell. All 22 reference notes were read; every one is an identical framework-owned self-improvement run projection ending in ''No skill/tool surface changed in this run'' (runs sirun_5b9b34d4..., sirun_440e3a2d..., sirun_53572991..., sirun_466b2917..., sirun_3e545bbd..., sirun_b10fc50b..., sirun_f7cd88f2..., sirun_326e8ee4..., sirun_82e27327..., sirun_8817e82a..., sirun_126d367d..., sirun_824f37f0..., sirun_2edbcf5c..., sirun_d62a3d9a..., sirun_bc4b64be..., sirun_dc87ffcf..., sirun_06dc147a..., sirun_feb30826..., sirun_3cdc9210..., sirun_8356e5c9...). None contains any reusable method, instruction, or correction to preserve, and SKILL.md itself carries no guidance, only meta-instructions for handling the notes. The skill carries include_in_prompt: true, so it is listed in every conversation while teaching nothing, and it holds needs_review: true, which was one of this audit''s wake reasons. There is nothing to move, publish, or correct; the review''s honest conclusion is retirement: files stay on disk, the skill leaves active discovery, and the review flag closes. Checked and rejected as out of scope or non-recurring: the 7x repeated_handoff_suppression and 1x goals_bookkeeping recurring_failure deterministic hypotheses both target objective-loop cadence/idle criteria and objective-loop prompts, which are system-prompt/policy surfaces this loop never changes; the single failed mainpuri-news-scan-3h cron run (9f393954-3fab-4647-bfa6-0a6f88bb9d91) was a transient worker-incomplete that self-recovered on neighboring runs; the 120 terminal subagent/tool failures are infrastructure/transient scatter (4x media.generate_video hard-403 from the known regional block, ~70 exec one-offs with no shared error shape, verification-challenge pauses the runtime already auto-retries, 2x disappeared background exec, single tool-call occurrences) with no repeated fixable method; the 14-Oct Instagram policy block was a single incident the agent handled correctly, so no amendment is warranted; the staged-content tap backlog cannot be auto-retired without violating the user''s explicit no-post-without-a-tap rule. No other learned files exist (consolidation not triggered).'
+  review_after: 2026-10-17T22:33:56.413549+00:00
+  reviewed_at: 2026-10-14T22:33:56.413549+00:00
+  run_id: sirun_df4f1bb19fed4caf88f3d94f0786c5d0

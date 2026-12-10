@@ -1,0 +1,5 @@
+name: "founder_os_telegram"
+title: "Founder OS Telegram Account Manager"
+description: "Autonomous Telegram-based remote management, task execution, reporting and business operations for this Muse account."
+category: "Work and knowledge"
+include_in_prompt: true

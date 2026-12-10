@@ -1,0 +1,23 @@
+name: post_watch_attribution_check
+title: Post-watch attribution check before asking about a new post
+description: Check your own recent remake and publish records before attributing a newly seen feed post to the user, and report it as your own work when it matches.
+category: Media
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:assistant-msg-ebd237b0-f6f4-4d9f-f8b9-c3d33a1033ac
+  - message:assistant-msg-b3c88e39-7845-61ae-7254-cb41d5df0eaa
+  - message:assistant-msg-76faad3d-b2f8-542b-66aa-8d43decf2cd2
+  - message:assistant-msg-bc097e43-4747-0ef1-ad6e-de0ec4649006
+  - scheduler_job:cosmox-origin-post-watch
+  measurement:
+    proxy_metric_id: post_watch_misattribution_rate
+    success_criterion: Zero post-watch turns in the 14-day window ask the user whether a post was theirs when an own same-day remake or publish record matches it, and zero scheduled-remake failure reports when the live link exists.
+    window_days: 14
+  rationale: 'On 28 Nov the cosmox-origin-post-watch job twice asked the user whether a newly seen Cosmox carousel was theirs when it was the system''s own same-day remake (05:25 and 11:55, each corrected minutes later), and the same morning a Sanskaar remake was reported as not published at 05:26 and then corrected as live at 05:28 with IG/FB/Threads links. The mechanism in all three is reporting or asking about a feed post without first checking own publish records and the live feed. No existing doc covers it: instagram_linked_account_check covers the pre-build unlink check, social_publishing_qa_gate covers pre-publish quality and a feed lookup before a retry only, and skill search found no post-watch attribution skill. The other window failures were checked and not proposed: Instagram-unlinked misses are already covered by instagram_linked_account_check inside its window to 2026-12-06, binding_retired spawn errors and generic work-not-finished cron failures have no shared skill-addressable shape, the Jazbaat picker cause is unknown, and only 2 active managed learned skills exist so consolidation is not triggered.'
+  needs_review: false
+  review_after: 2026-12-12T14:59:44.033472+00:00
+  reviewed_at: 2026-11-28T14:59:44.033472+00:00
+  run_id: sirun_59cab622149d495e9d3fc62f846a7832

@@ -1,0 +1,164 @@
+{
+  "title": "Automation concept demo",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "duration_frames": 450,
+  "style": "engineering",
+  "caption_style": "impact",
+  "timing_status": "provisional",
+  "shots": [
+    {
+      "id": "s1",
+      "start_frame": 0,
+      "end_frame": 90,
+      "scene": "assembly",
+      "camera": "reveal",
+      "vo": "Manual work piles up.",
+      "headline": "MANUAL WORK PILES UP",
+      "purpose": "Hook",
+      "kicker": "WORKFLOW / 1"
+    },
+    {
+      "id": "s2",
+      "start_frame": 90,
+      "end_frame": 180,
+      "scene": "network",
+      "camera": "orbit",
+      "vo": "Connect repeated steps.",
+      "headline": "CONNECT THE STEPS",
+      "purpose": "Mechanism",
+      "kicker": "WORKFLOW / 2"
+    },
+    {
+      "id": "s3",
+      "start_frame": 180,
+      "end_frame": 270,
+      "scene": "building",
+      "camera": "low",
+      "vo": "Build one reliable system.",
+      "headline": "BUILD A SYSTEM",
+      "purpose": "Proof illustration",
+      "kicker": "WORKFLOW / 3"
+    },
+    {
+      "id": "s4",
+      "start_frame": 270,
+      "end_frame": 360,
+      "scene": "comparison",
+      "camera": "track",
+      "vo": "Compare the actual output.",
+      "headline": "CHECK THE OUTPUT",
+      "purpose": "Validation",
+      "kicker": "WORKFLOW / 4"
+    },
+    {
+      "id": "s5",
+      "start_frame": 360,
+      "end_frame": 450,
+      "scene": "product",
+      "camera": "push",
+      "vo": "Start with one task.",
+      "headline": "START WITH ONE TASK",
+      "purpose": "CTA",
+      "kicker": "WORKFLOW / 5"
+    }
+  ],
+  "words": [
+    {
+      "text": "Manual",
+      "start": 0.15,
+      "end": 0.59
+    },
+    {
+      "text": "work",
+      "start": 0.65,
+      "end": 1.09
+    },
+    {
+      "text": "piles",
+      "start": 1.15,
+      "end": 1.5899999999999999
+    },
+    {
+      "text": "up.",
+      "start": 1.65,
+      "end": 2.09
+    },
+    {
+      "text": "Connect",
+      "start": 3.15,
+      "end": 3.59
+    },
+    {
+      "text": "repeated",
+      "start": 3.65,
+      "end": 4.09
+    },
+    {
+      "text": "steps.",
+      "start": 4.15,
+      "end": 4.590000000000001
+    },
+    {
+      "text": "Build",
+      "start": 6.15,
+      "end": 6.590000000000001
+    },
+    {
+      "text": "one",
+      "start": 6.65,
+      "end": 7.090000000000001
+    },
+    {
+      "text": "reliable",
+      "start": 7.15,
+      "end": 7.590000000000001
+    },
+    {
+      "text": "system.",
+      "start": 7.65,
+      "end": 8.09
+    },
+    {
+      "text": "Compare",
+      "start": 9.15,
+      "end": 9.59
+    },
+    {
+      "text": "the",
+      "start": 9.65,
+      "end": 10.09
+    },
+    {
+      "text": "actual",
+      "start": 10.15,
+      "end": 10.59
+    },
+    {
+      "text": "output.",
+      "start": 10.65,
+      "end": 11.09
+    },
+    {
+      "text": "Start",
+      "start": 12.15,
+      "end": 12.59
+    },
+    {
+      "text": "with",
+      "start": 12.65,
+      "end": 13.09
+    },
+    {
+      "text": "one",
+      "start": 13.15,
+      "end": 13.59
+    },
+    {
+      "text": "task.",
+      "start": 13.65,
+      "end": 14.09
+    }
+  ]
+}

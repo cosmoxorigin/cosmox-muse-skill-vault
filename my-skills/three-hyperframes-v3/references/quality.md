@@ -1,0 +1,19 @@
+# Quality gates — every frame matters
+
+## Before full render
+Review five hook candidates, select based on specificity and proof; ensure immediate subject visibility and no dead intro. Check every spoken claim against research. Inspect all asset licences, citations, captions and pronunciation. Confirm timing against real audio, no placeholders. Run `python scripts/validate_timeline.py path/to/timeline.json`. Check browser console, failed network/assets, readiness, representative 5-second render, random seek consistency, and mobile scale preview. Do not treat structural checks as artistic approval.
+
+## Full frame and shot-level QA
+Run `python scripts/frame_qa.py renders/master.mp4 work/qa` (requires FFmpeg). Decodes entire video, logs black and freeze candidates, stream metadata and measured frame count. A freeze may be an intentional still/hold; black may be an intentional transition. Inspect every flagged range. This is automated detection, not a semantic visual inspection. Additionally inspect shot start/middle/end, every transition ±2 frames, caption starts/ends, first and final frames, and high motion segments. Use full playback with headphones and phone-sized playback; generate contact sheets at least every second for shorts, at exact boundary times as needed. For literal manual all-frame review, export all frames, review sequentially and record coverage; otherwise report sampled frames honestly.
+
+For each sampled frame ask: can I identify subject instantly? Is the composition balanced for vertical? Is there a meaningful depth or focal point? Is text legible and exact? Any UI overlap, face cut, geometry intersection, shadow artifacts, stretching, compression, blank canvas, frame-edge pop or unexpected flicker? Is the shot doing information, emotion or attention work? Do not add animation merely to avoid a static frame.
+
+## Score each category 0–10 (weighted, internal heuristic, not measured retention)
+- Hook & promise 15%; narrative/payoff 15%; factual accuracy & evidence 10%; VO/delivery 10%; composition/framing 10%; meaningful animation/camera 10%; captions/accessibility 10%; audio/mix 10%; technical integrity 5%; rights/credits 5%.
+- 0–3 broken, 4–6 needs major edit, 7 acceptable but weak, 8 strong, 9–10 exceptional with specific evidence. Target weighted ≥8.5 and every category ≥8; repair lower scores and reassess. Hard fails override score: false factual claim, missing rights, clipped/missing VO, wrong aspect/fps, broken timeline, unreadable captions, decode errors, unexplained black/frozen frames, missing expected content. Never manufacture a score or declare pass without actually checking.
+
+## Mix QA
+48kHz stereo, -14 ±1 LUFS integrated, peak ≤ -1 dBTP. `ffmpeg -hide_banner -i master.mp4 -af ebur128=peak=true -f null -` (inspect summary). Compare short-term loudness across narration sections and listen for pumping or hot SFX; original kit targets neighbouring seconds ~3 LU max change outside intentional moments, similar VO sections ~±2 LU. If a 15-second short has limited short-term windows, prioritize audible consistency and true peak. Preserve intentional dynamic changes.
+
+## Improvement loop
+Log issue id, exact time/frame, current screenshot, reason, severity, proposed change, new screenshot, test result. Prioritize hook and clarity, then factual/technical correctness, then caption/camera/audio refinements, finally decoration. Run regressions after edits and validate final encode. QA report includes actual dimensions/fps/duration/frame count/loudness/true peak, asset rights status, hook reasoning, visual sample coverage, scores with evidence, limitations and remaining weaknesses. Avoid promised retention or Content ID immunity. Keep reusable scene modules and versioned feedback; compare next video with strongest prior work, not merely previous version.

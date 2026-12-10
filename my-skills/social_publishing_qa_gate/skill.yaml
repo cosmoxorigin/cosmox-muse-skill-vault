@@ -1,0 +1,25 @@
+name: social_publishing_qa_gate
+title: Pre-publish reel quality gate
+description: Catch overlap, wrong-handle, oversize, missing-face, undisclosed-audio and duplicate-publish defects in a final reel before it goes live.
+category: Media
+include_in_prompt: false
+amends:
+  skill: social_publishing
+  reviewed_revision: 402987ca7d0be1b2dda784307ed8840883236c6039ed1eef283fa2cb9b404cb7
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - scheduler_job:yodha-4pm-millionaire
+  - af6ec70e53fb8ba34e7c713053d4e22e31f772d34ee5080f9830f69043dc2d26
+  - /opt/muse/skills/social-publishing/SKILL.md
+  - /home/hatch/workspace/custom-skills/social_publishing_qa_gate/skill.yaml
+  measurement:
+    proxy_metric_id: live_publish_defect_rate
+    success_criterion: Zero live reels or carousels in the 14-day window that duplicate a post already published on the same destination, alongside zero overlap, wrong-handle, missing-face and undisclosed-audio defects.
+    window_days: 14
+  needs_review: false
+  rationale: 'Evidence gate wake reason amendment_base_changed: the system social_publishing inventory lists amendment social_publishing_qa_gate as needs_review with reviewed_revision aba5a77b7169377d4efcbb9c3c55cd76b0c0b2f7ccad0723e9b24b881d645bd6 against current_revision 402987ca7d0be1b2dda784307ed8840883236c6039ed1eef283fa2cb9b404cb7. Reading the updated base at /opt/muse/skills/social-publishing/SKILL.md shows publish and verify guidance but no pre-build duplicate check, frame sampling, handle matching, cover person photo or audio disclosure, so the amendment is not subsumed and must be renewed rather than retired. Renewing keeps the Yodha duplicate guard from 30 Nov (duplicate https://www.instagram.com/p/DgXOw0fDn4D/ versus original https://www.instagram.com/p/DgSFSPVDogb/) in force. Other window failures checked and not proposed: Instagram-unlinked misses covered by instagram_linked_account_check to 2026-12-06, post-watch inside window to 2026-12-12, binding_retired spawn errors and generic work-not-finished cron failures (yodha-8pm-naval b52f641b-79cb-4444-b017-e3a454f41818, disciplinefolio-post-8pm 17d33024-05ce-44c6-bafb-ebee284f5a3b, jazbaat-reel-7pm c127f18b-7fa4-4441-99a7-8b4eb8149663, daily-workout-reminder 3ef4b7c8-8a6a-472b-b0bd-4b9587e5897c) show no shared skill-addressable shape, delegated transcripts were empty, and consolidation is not triggered with 3 active managed learned skills.'
+  review_after: 2026-12-17T15:12:15.461237+00:00
+  reviewed_at: 2026-12-03T15:12:15.461237+00:00
+  run_id: sirun_732a881b57e44444a5310db94d50aeab

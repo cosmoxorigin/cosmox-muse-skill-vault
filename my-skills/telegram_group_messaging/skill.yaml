@@ -1,0 +1,5 @@
+name: "telegram_group_messaging"
+title: "Telegram group messaging"
+description: "Send messages to one shared Telegram group from many Muse accounts through a single bot, with sender names, addressed commands, and a scheduled watch for replies."
+category: "Work and knowledge"
+include_in_prompt: true

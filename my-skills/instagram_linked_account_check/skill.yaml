@@ -1,0 +1,22 @@
+name: instagram_linked_account_check
+title: Instagram linked-account check before auto-posts
+description: Verify the destination Instagram account is still linked and publishable before building a scheduled reel or post, and surface an unlink loudly instead of failing silently.
+category: Media
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - 7ddd25f8-f433-4095-a49e-b3cabcfa0225
+  - 7a4cfa10-17bc-44d9-b64a-53f6b6814462
+  - 1eb0672f-432d-4cb3-9a5b-e51056c9fd56
+  - 3ef048da-48d9-4283-b487-acf2944b2551
+  measurement:
+    proxy_metric_id: auto_post_unlinked_miss_rate
+    success_criterion: No scheduled auto-post slot in the 14-day window builds content and then fails to publish because the destination was unlinked without a same-day loud notice naming the destination and the relink step, and no unlink is reported for a transient auth failure that recovers on recheck.
+    window_days: 14
+  rationale: 'Two Instagram accounts unlinked in the same window and their scheduled slots kept failing: Jazbaat missed both 22 Nov reels for a sixth straight miss with content built but unpublishable, and Disciplinefolio missed its 22 Nov 5 PM slot with its image already ready plus the 8 PM slot, with cron errors stating the Instagram account is not connected. The linked list then held only five accounts. No existing doc covers this: the social_publishing_qa_gate covers reel quality, handle, size, cover and audio only, and the custom.instagram_availability amendment covers username availability only. A per-account check before building, with one recheck for the transient auth failure seen on the 22 Nov post-watch run that recovered on recheck, stops wasted builds and turns a silent miss into a loud relink notice. The Jazbaat picker-skip and the scattered tool failures were checked and not proposed: the picker cause is unknown with state.json correct, and the tool failures show no shared fixable shape.'
+  needs_review: false
+  review_after: 2026-12-06T15:05:53.121983+00:00
+  reviewed_at: 2026-11-22T15:05:53.121983+00:00
+  run_id: sirun_6bd0d329e77a41eeb3819deedfba3ec7

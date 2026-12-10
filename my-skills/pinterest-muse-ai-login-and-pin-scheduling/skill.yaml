@@ -1,0 +1,5 @@
+name: "pinterest_muse_ai_login_and_pin_scheduling"
+title: "Pinterest login and pin scheduling with Muse AI"
+description: "Log Muse AI into Pinterest once with the login card or browser route, then let it schedule many pins and run daily Pinterest work. Use when the user asks how to connect Muse AI to Pinterest, or about the Digital Haical Pinterest login reel."
+category: "Work and knowledge"
+include_in_prompt: true

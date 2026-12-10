@@ -1,0 +1,33 @@
+{
+  "name": "what-if-video-plugin",
+  "version": "1.1.0",
+  "description": "One topic in, a voiced 1080p What If stick-figure animation out. Guided intake (topic, duration, language, ElevenLabs key or host voice library, voice, format), local Remotion render, inline delivery under 100 MB, Google Drive link at 100 MB or more.",
+  "entry": "PLUGIN.md",
+  "pipeline": "SKILL.md",
+  "references": ["references/formula.md", "references/look.md", "references/kit.md", "references/sound.md", "references/traps.md", "references/languages.md", "references/production-hardening.md"],
+  "scripts": {
+    "voices": "scripts/voices.py",
+    "voice": "scripts/voice.py",
+    "voice_local": "scripts/voice_local.py",
+    "plan": "scripts/plan.py",
+    "stills": "scripts/stills.mjs",
+    "board": "scripts/board.py",
+    "sfx": "scripts/sfx.py",
+    "mixcheck": "scripts/mixcheck.py",
+    "motiongrid": "scripts/motiongrid.py",
+    "master": "scripts/master.py",
+    "render_parts": "scripts/render_parts.py",
+    "deliver": "scripts/deliver.py"
+  },
+  "inputs": {
+    "topic": {"ask": true, "example": "What if you could pause everyone but you?"},
+    "duration_seconds": {"ask": true, "default": 20, "min": 15},
+    "language": {"ask": true, "default": "en"},
+    "elevenlabs_api_key": {"ask": true, "secret": true, "store": "secure vault / .env as ELEVENLABS_API_KEY on the person's own machine only, never pasted in chat", "optional": true, "fallback": "host built-in voice library"},
+    "voice": {"ask": true, "source": "scripts/voices.py or host voice library"},
+    "format": {"ask": true, "options": ["landscape", "vertical", "square"], "default": "landscape"}
+  },
+  "output": {"resolution": "1080p", "fps": 30, "loudness": "-14 LUFS", "delivery": {"under_100mb": "inline", "100mb_or_more": "google_drive_link"}},
+  "requires": ["node>=18", "ffmpeg", "ffprobe", "python>=3.9", "numpy", "Pillow"],
+  "license": "See LICENSE (code); Remotion, ElevenLabs and font terms in README.md"
+}
