@@ -12,7 +12,6 @@ Public repo: https://github.com/cosmoxorigin/cosmox-muse-skill-vault
 ```
 cosmox-muse-skill-vault/
   README.md                  <- this file
-  README-upstream.md         <- the original cosmox-muse-skill-vault README (preserved)
   LICENSE                    <- upstream license
   CONTRIBUTING.md            <- upstream contributing guide
   skills/                    <- 901 curated upstream skills
